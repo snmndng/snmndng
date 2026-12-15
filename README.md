@@ -6,11 +6,11 @@ I work across the stack—from API contracts and databases to responsive web app
 
 ## 🛠️ Core Stack
 
-- **Backend:** Python, Django 5, Strawberry GraphQL, REST APIs, Celery
+- **Backend:** Python, C, Django 5, Strawberry GraphQL, REST APIs, Celery
 - **Frontend:** TypeScript, React, Next.js, PWA applications
-- **Data:** PostgreSQL, Redis, PgBouncer, multi-tenant data isolation
+- **Data:** PostgreSQL, MySQL, Redis, PgBouncer, multi-tenant data isolation
 - **Platform:** Docker, Linux, CI/CD, deployment automation
-- **Commerce:** Payment integrations, checkout workflows, analytics, and order processing
+- **Commerce:** Paystack and other payment integrations, checkout workflows, analytics, and order processing
 
 ## 🎯 Engineering Focus
 
@@ -24,9 +24,9 @@ I work across the stack—from API contracts and databases to responsive web app
 
 - [safaricom_ctf2026](https://github.com/snmndng/safaricom_ctf2026) — Python CTF challenges and security exercises
 
-## 🌱 Growing My Skills
+## 🌱 Currently Learning
 
-I am deepening my experience in distributed systems, cloud infrastructure, and secure financial and commerce integrations.
+Expanding my skills in Java and C++, while continuing to deepen my experience in distributed systems, cloud infrastructure, and secure financial and commerce integrations.
 
 ## 🤝 Connect
 
