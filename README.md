@@ -1,29 +1,32 @@
 # Hi, I'm snmndng
 
-Full-stack software engineer building production-minded e-commerce, fintech, and edtech systems.
+**Full-stack software engineer** focused on reliable e-commerce, fintech, and edtech systems.
 
-## What I build
+I design and build API-first applications across the stack, with an emphasis on maintainable architecture, strong data boundaries, and practical operations.
 
-- **Backends:** Django 5, Strawberry GraphQL, REST APIs, Celery, PostgreSQL, Redis
-- **Frontend:** React, Next.js, TypeScript, PWA applications
-- **Commerce:** Saleor apps, payment integrations, analytics, checkout, and order workflows
-- **Platform:** Docker, PostgreSQL Row-Level Security, PgBouncer, Linux, and CI/CD
-- **Payments:** M-Pesa and PesaPal integrations
+## Core stack
 
-## Selected engineering themes
+- **Backend:** Python, Django 5, Strawberry GraphQL, REST APIs, Celery
+- **Frontend:** TypeScript, React, Next.js, PWA applications
+- **Data:** PostgreSQL, Redis, PgBouncer, multi-tenant data isolation
+- **Platform:** Docker, Linux, CI/CD, deployment automation
+- **Commerce:** Payment integrations, checkout workflows, analytics, and order processing
 
-- Multi-tenant edtech API and infrastructure with tenant isolation and GraphQL
-- Saleor e-commerce dashboard applications and embedded analytics
-- Payment gateway integrations for East African payment methods
-- Containerized, API-first systems with runbooks and deployment automation
+## Engineering focus
+
+- Building scalable GraphQL and REST APIs with clear contracts
+- Implementing tenant-aware data isolation and secure application boundaries
+- Creating responsive, accessible web experiences with React and Next.js
+- Automating containerized deployments and operational runbooks
+- Turning complex business workflows into dependable, observable systems
 
 ## Public work
 
-- [safaricom_ctf2026](https://github.com/snmndng/safaricom_ctf2026) - Python CTF and security exercises
+- [safaricom_ctf2026](https://github.com/snmndng/safaricom_ctf2026) — Python CTF challenges and security exercises
 
-## Currently focused on
+## Currently learning and building
 
-Building reliable software with clear contracts, strong data isolation, observable deployments, and practical documentation.
+I’m continuing to deepen my experience in distributed systems, cloud infrastructure, and secure financial and commerce integrations.
 
 ## Connect
 
