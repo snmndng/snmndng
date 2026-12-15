@@ -4,6 +4,8 @@
 
 I work across the stack—from API contracts and databases to responsive web applications—with a focus on maintainable architecture, secure data boundaries, and practical operations.
 
+Much of my engineering work is in private repositories for product, client, or internal use. My public profile includes selected portfolio projects and demonstrations.
+
 ## 🛠️ Core Stack
 
 - **Backend:** Python, C, Django 5, Strawberry GraphQL, REST APIs, Celery
