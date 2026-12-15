@@ -1,10 +1,10 @@
-# Hi, I'm snmndng
+# 👋 Hi, I'm snmndng
 
-**Full-stack software engineer** focused on reliable e-commerce, fintech, and edtech systems.
+**Full-stack software engineer** building dependable e-commerce, fintech, and edtech systems.
 
-I design and build API-first applications across the stack, with an emphasis on maintainable architecture, strong data boundaries, and practical operations.
+I work across the stack—from API contracts and databases to responsive web applications—with a focus on maintainable architecture, secure data boundaries, and practical operations.
 
-## Core stack
+## 🛠️ Core Stack
 
 - **Backend:** Python, Django 5, Strawberry GraphQL, REST APIs, Celery
 - **Frontend:** TypeScript, React, Next.js, PWA applications
@@ -12,22 +12,22 @@ I design and build API-first applications across the stack, with an emphasis on 
 - **Platform:** Docker, Linux, CI/CD, deployment automation
 - **Commerce:** Payment integrations, checkout workflows, analytics, and order processing
 
-## Engineering focus
+## 🎯 Engineering Focus
 
-- Building scalable GraphQL and REST APIs with clear contracts
+- Designing GraphQL and REST APIs with clear, testable contracts
 - Implementing tenant-aware data isolation and secure application boundaries
-- Creating responsive, accessible web experiences with React and Next.js
+- Building accessible, responsive experiences with React and Next.js
 - Automating containerized deployments and operational runbooks
-- Turning complex business workflows into dependable, observable systems
+- Turning complex business workflows into observable, maintainable systems
 
-## Public work
+## 🚀 Public Work
 
 - [safaricom_ctf2026](https://github.com/snmndng/safaricom_ctf2026) — Python CTF challenges and security exercises
 
-## Currently learning and building
+## 🌱 Growing My Skills
 
-I’m continuing to deepen my experience in distributed systems, cloud infrastructure, and secure financial and commerce integrations.
+I am deepening my experience in distributed systems, cloud infrastructure, and secure financial and commerce integrations.
 
-## Connect
+## 🤝 Connect
 
 - GitHub: [@snmndng](https://github.com/snmndng)
